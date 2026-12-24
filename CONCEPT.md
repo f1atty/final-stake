@@ -110,7 +110,7 @@ Brune loves a punt, so this is a core feature, not a side bit.
 
 ## How we'd build it
 
-- **Real iPhone app** installed via TestFlight (proposed stack: Expo + Supabase, see `CLAUDE.md`). A web version can come out of the same code for anyone on Android.
+- **iPhone and Android:** either a real app or a web app, see `OPTIONS.md`. Same Supabase backend either way.
 - **Login:** pick your name plus a 4-digit PIN. No accounts.
 - **Live backend: Supabase (free tier).** Prices need to update on everyone's phone instantly. Don't use GitHub-sync like the World Cup sweep: 15 people trading at once would clash.
 - **Push notifications:** "$BRUNE down 20%", "New bet open", "Margin call". This is the main reason to go native.

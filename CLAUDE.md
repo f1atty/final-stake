@@ -11,8 +11,9 @@ Guidance for Claude Code (and humans) working in this repo.
 
 ## Stack (proposed, TBC with Brad)
 
-- **Goal:** a real iPhone app (via TestFlight), not just a web app
-- **Proposed:** Expo (React Native + TypeScript) + Supabase (Postgres, realtime, auth)
+- **Must work on iPhone and Android**, live across all 15 phones, with progress saved centrally
+- **Backend (agreed in both options):** Supabase (Postgres, realtime, auth, edge functions)
+- **Frontend:** two options in `OPTIONS.md` (A: Expo native app, B: React web app). Not decided yet.
 - **Login:** pick your name + 4-digit PIN. No email accounts.
 - Don't start building until the stack is confirmed.
 

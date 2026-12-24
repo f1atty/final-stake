@@ -15,7 +15,7 @@ Concept stage (working draft). Nothing built yet.
 
 ## Stack
 
-Proposed, TBC: Expo (React Native + TypeScript) + Supabase, shipped to iPhones via TestFlight. See `CLAUDE.md`.
+Backend: Supabase. Frontend: native app or web app, TBC. See [`OPTIONS.md`](OPTIONS.md).
 
 ## Running locally
 
