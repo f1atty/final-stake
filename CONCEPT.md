@@ -45,14 +45,44 @@ Concept doc for a weekend-long trading/betting game for Brune's bucks party. Bru
 - **Trading pressure:** every buy pushes the price up a bit and every sell pushes it down. That makes pumping your mate (or yourself) a real strategy.
 - **$BRUNE is the blue chip:** extra-large swings, plus a "BRUNE 15" index fund for the cowards
 
-### 2. Betting (prediction markets)
+### 2. Betting markets (Polymarket style, anything goes)
 
-- Yes/No markets on anything:
+Brune loves a punt, so this is a core feature, not a side bit.
+
+**Creating markets**
+- Anyone can create a market on anything: bets, dares, predictions. No approval.
   - "Brune cries before midnight"
-  - "Fridge in bed before 1am"
-  - "Who wins beer pong"
-- Anyone can create a market and the admin resolves it
-- **Bets move stocks too.** If everyone backs you to win and you lose, your price tanks. That's where the drama comes from.
+  - "Fridge skulls a VB in under 5 seconds"
+  - "Who spews first?" (multi-outcome, one option per boy)
+- Each market has a question, outcomes (Yes/No or multiple choice), a close time and a "resolves by" rule
+- **The creator seeds the pot from their own cash** (e.g. $200 minimum). That's the filter: shit markets just sit there, and the creator wears the cost.
+- The creator earns a small cut of the volume (e.g. 2%), so good markets pay off
+
+**Trading**
+- Outcomes trade like shares between $0 and $1, and the price is the crowd's odds (Yes at $0.70 = 70% chance)
+- A winning share pays $1 and a losing one pays $0
+- You can sell before the market closes to lock in profit or cut losses
+- Prices are set by an automated market maker (LMSR or CPMM), so there's always someone to trade against. No order book.
+
+**Resolving (no admin)**
+1. When the market closes, the creator proposes the result
+2. A **15 minute dispute window** opens and everyone gets a push notification
+3. No dispute: the market settles automatically
+4. Disputed: a **crowd vote** decides. Majority wins, and the voters are everyone except the boys the market is about.
+5. If a vote is a tie or nobody votes, the market is void and everyone gets their money back
+- Lying about a result and getting overturned costs the creator a fine (and a drink)
+
+**Chaos rules**
+- **Betting on yourself is allowed.** Throwing your own dare is part of the game.
+- **Markets move stocks.** If a market is about a boy, the result nudges his stock (e.g. a big Yes win +5%, a public failure -5%)
+- **Trending feed:** the hottest markets by volume go at the top, and they show on the TV
+
+### 2a. The Pokies
+
+- A slot machine mini-game using the boys' faces as symbols
+- Spend fake cash to spin. Three Brunes is the jackpot.
+- Progressive jackpot that grows with every spin across the group and shows live on the TV
+- Optional house rules: hitting the jackpot means you hand out drinks; a losing streak means you take one
 
 ### 3. Chaos layer (the fun bit)
 
@@ -73,9 +103,10 @@ Concept doc for a weekend-long trading/betting game for Brune's bucks party. Bru
 
 - **Portfolio:** cash, holdings, P&L (styled like Stake)
 - **Market:** all 15 stocks with sparkline charts
-- **Bets:** open markets you can back
-- **TV mode:** live ticker and leaderboard on the house TV. This makes it feel real.
-- **Admin panel:** log event results, push news, resolve bets
+- **Bets:** trending and new markets, create a market, your open positions, disputes to vote on
+- **Pokies:** the slot machine
+- **TV mode:** live ticker, leaderboard, hottest markets and jackpot on the house TV. This makes it feel real.
+- **Admin panel:** log event results and push news (betting markets don't need an admin)
 
 ## How we'd build it
 
@@ -91,15 +122,19 @@ Concept doc for a weekend-long trading/betting game for Brune's bucks party. Bru
 |-----|---------|
 | Stocks and trading | Breaking news |
 | Event results | Short selling |
-| Yes/No bets | Margin calls |
+| Betting markets: create, trade, resolve, dispute (Yes/No) | Margin calls |
 | Portfolio + leaderboard | ASIC investigations |
 | TV mode | CMO special, index fund |
-| Admin panel | Drinks rules baked into the app |
+| Admin panel (events and news) | Drinks rules baked into the app |
+| The Pokies | Multi-outcome markets, creator fees, markets moving stocks |
 
 ## Risks to plan for
 
 - **Fake money only.** Real money turns it into actual gambling and causes drama. Settle prizes separately if you want stakes.
-- **Admin load:** someone sober-ish has to log results. Keep it to 2 taps per event.
+- **Admin load:** someone sober-ish has to log event results. Keep it to 2 taps per event. Betting markets resolve themselves.
+- **Market spam:** with no approval, the creator's seed money is the only filter. If it gets out of hand, raise the minimum seed.
+- **Dispute fatigue:** if every market gets disputed, the boys will stop voting. A fine for losing a dispute discourages trolling.
+- **Economy balance:** betting markets and the Pokies can create or destroy a lot of cash. Run the simulator to check that one lucky spin doesn't decide the whole weekend.
 - **Drunk UX:** big buttons, no fiddly inputs, and an undo on trades
 - **House wifi or reception:** check it, because the app is dead without it
 - **Don't over-build.** Ship the MVP first and only add phase 2 if there's time.
