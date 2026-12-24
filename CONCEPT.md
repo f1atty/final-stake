@@ -124,7 +124,8 @@ Every boy has a real account, so every trade, bet, market and vote is tied to wh
 - We create all 15 accounts up front (a setup script seeds them into Supabase Auth)
 - Username = nickname (e.g. `fridge`). Password = a generated 6-character code (Supabase needs at least 6).
 - Behind the scenes each account uses a fake email (e.g. `fridge@finalstake.app`). The boys never see it or get emails.
-- **Option: personal login links.** Each boy gets a one-tap link that logs him straight in, with no typing. Better for drunk thumbs, slightly more to build.
+- **Decided:** username + password/PIN (not personal login links). If it's a PIN, make it 6 digits to meet the Supabase minimum.
+- **Admins:** Flatty and Brad (for now)
 
 **Sharing logins**
 - DM each boy his own login. **Don't post them in the group chat**, or anyone can trade as anyone.
@@ -162,8 +163,4 @@ Every boy has a real account, so every trade, bet, market and vote is tied to wh
 
 ## Inputs needed
 
-- [ ] Dates of the weekend (how long we have)
-- [x] The 15 names (see The listings)
-- [ ] Planned activities (golf, poker, beer pong etc.)
-- [ ] Who's the admin
-- [ ] Does Brune know about the app, or is it a surprise?
+Moved to [`TODO.md`](TODO.md).
