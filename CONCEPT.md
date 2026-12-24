@@ -111,10 +111,31 @@ Brune loves a punt, so this is a core feature, not a side bit.
 ## How we'd build it
 
 - **iPhone and Android:** either a real app or a web app, see `OPTIONS.md`. Same Supabase backend either way.
-- **Login:** pick your name plus a 4-digit PIN. No accounts.
+- **Login:** pre-made accounts, one per boy (see Accounts below)
 - **Live backend: Supabase (free tier).** Prices need to update on everyone's phone instantly. Don't use GitHub-sync like the World Cup sweep: 15 people trading at once would clash.
 - **Push notifications:** "$BRUNE down 20%", "New bet open", "Margin call". This is the main reason to go native.
 - **Build effort:** an MVP is a few sessions with Claude, then a test run with 2 or 3 mates
+
+## Accounts
+
+Every boy has a real account, so every trade, bet, market and vote is tied to who did it.
+
+**Pre-made, not sign-up**
+- We create all 15 accounts up front (a setup script seeds them into Supabase Auth)
+- Username = nickname (e.g. `fridge`). Password = a generated 6-character code (Supabase needs at least 6).
+- Behind the scenes each account uses a fake email (e.g. `fridge@finalstake.app`). The boys never see it or get emails.
+- **Option: personal login links.** Each boy gets a one-tap link that logs him straight in, with no typing. Better for drunk thumbs, slightly more to build.
+
+**Sharing logins**
+- DM each boy his own login. **Don't post them in the group chat**, or anyone can trade as anyone.
+- The app stays logged in on the phone, so they only enter it once
+- They can change their password in the app, and an admin can reset a forgotten one
+
+**Who did what**
+- Every action is stored with the player and a timestamp: trades, bets, markets created, results proposed, disputes, votes, pokies spins
+- The server checks you can only act as yourself (Supabase row-level security)
+- A **public activity feed** shows it to everyone: "Sherm bought 50 $BRUNE", "Karoo created 'Fridge spews before 11pm'". Half the fun is seeing who's betting against who.
+- An admin flag on accounts (for event results and news only)
 
 ## MVP vs phase 2
 

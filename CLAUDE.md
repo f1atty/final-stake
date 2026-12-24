@@ -14,7 +14,7 @@ Guidance for Claude Code (and humans) working in this repo.
 - **Must work on iPhone and Android**, live across all 15 phones, with progress saved centrally
 - **Backend (agreed in both options):** Supabase (Postgres, realtime, auth, edge functions)
 - **Frontend:** two options in `OPTIONS.md` (A: Expo native app, B: React web app). Not decided yet.
-- **Login:** pick your name + 4-digit PIN. No email accounts.
+- **Accounts:** 15 pre-made Supabase Auth accounts (nickname + generated code, fake internal emails). Every action is stored against the player. See Accounts in `CONCEPT.md`.
 - Don't start building until the stack is confirmed.
 
 ## Rules
