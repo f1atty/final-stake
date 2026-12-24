@@ -3,7 +3,7 @@
 Concept doc for a weekend-long trading/betting game for Brune's bucks party. Brune spent 7 years at Stake, ending up as CMO, so the app is built around Stake vibes.
 
 - **Format:** 2-night house stay, 15 boys
-- **Status:** Concept. Waiting on inputs (see bottom).
+- **Status:** Working draft, not final. Everything here is up for debate (Brad to add his input). Waiting on inputs (see bottom).
 
 ## The concept
 
@@ -79,11 +79,11 @@ Concept doc for a weekend-long trading/betting game for Brune's bucks party. Bru
 
 ## How we'd build it
 
-- **Web app, no install.** The boys open a link and add it to their home screen.
+- **Real iPhone app** installed via TestFlight (proposed stack: Expo + Supabase, see `CLAUDE.md`). A web version can come out of the same code for anyone on Android.
 - **Login:** pick your name plus a 4-digit PIN. No accounts.
 - **Live backend: Supabase (free tier).** Prices need to update on everyone's phone instantly. Don't use GitHub-sync like the World Cup sweep: 15 people trading at once would clash.
-- **Hosting:** GitHub Pages, same as the other projects
-- **Build effort:** a solid MVP is a few sessions with Claude, then a test run with 2 or 3 mates
+- **Push notifications:** "$BRUNE down 20%", "New bet open", "Margin call". This is the main reason to go native.
+- **Build effort:** an MVP is a few sessions with Claude, then a test run with 2 or 3 mates
 
 ## MVP vs phase 2
 

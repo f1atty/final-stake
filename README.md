@@ -11,25 +11,15 @@ Full mechanics, listings and MVP scope are in [`CONCEPT.md`](CONCEPT.md).
 
 ## Status
 
-Concept stage. Nothing built yet.
+Concept stage (working draft). Nothing built yet.
 
 ## Stack
 
-- Vanilla HTML, CSS and JS (no build step)
-- Supabase for live shared data
-- Hosted on GitHub Pages
+Proposed, TBC: Expo (React Native + TypeScript) + Supabase, shipped to iPhones via TestFlight. See `CLAUDE.md`.
 
 ## Running locally
 
-Once there's code:
-
-```bash
-git clone https://github.com/f1atty/final-stake.git
-cd final-stake
-python3 -m http.server 8000
-```
-
-Then open http://localhost:8000.
+TBC once the stack is confirmed.
 
 ## Working on it
 

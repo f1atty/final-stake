@@ -6,15 +6,15 @@ Guidance for Claude Code (and humans) working in this repo.
 
 **Brune's Final Stake**: a stock market and betting game for Brune's bucks weekend (15 boys, 2-night house stay). Each boy is a stock, events and bets move prices, and the highest net worth at the end wins.
 
-- `CONCEPT.md` is the source of truth for mechanics, the 15 listings, MVP scope and open inputs. Read it before building anything.
+- `CONCEPT.md` is a **working draft**, not final. Mechanics, scope and names are open for input from both builders. Read it for context, but don't treat anything in it as locked.
 - Built by Flatty and Brad. Keep it a surprise: never put Brune's contact details or anything that would tip him off in the repo.
 
-## Stack (agreed, don't change without both builders agreeing)
+## Stack (proposed, TBC with Brad)
 
-- **Frontend:** vanilla HTML, CSS and JS. No framework, no build step.
-- **Backend:** Supabase (Postgres + realtime) for shared state: prices, trades, bets, results.
-- **Hosting:** GitHub Pages from `main`.
+- **Goal:** a real iPhone app (via TestFlight), not just a web app
+- **Proposed:** Expo (React Native + TypeScript) + Supabase (Postgres, realtime, auth)
 - **Login:** pick your name + 4-digit PIN. No email accounts.
+- Don't start building until the stack is confirmed.
 
 ## Rules
 
