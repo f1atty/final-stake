@@ -22,6 +22,7 @@ Guidance for Claude Code (and humans) working in this repo.
 - **Fake money only.** No real-money features, payments or payout logic.
 - **Mobile first.** Built for drunk thumbs on phones: big buttons, minimal typing, an undo on trades.
 - **MVP first.** Phase 2 features (see `CONCEPT.md`) only once the MVP works end to end.
+- **Logins:** the repo is public. The generated player logins live only in `logins.csv` (gitignored) and in Supabase, never in code or docs.
 - **Secrets:** the Supabase anon key may live in frontend code, but only with row-level security on. The service role key must never be committed. Use `.env` (gitignored).
 - Australian English. No em dashes.
 
