@@ -7,7 +7,7 @@ The trading and betting game for Brune's bucks weekend.
 - Win events, back bets and pump your mates to move prices
 - Highest net worth on Sunday morning wins
 
-Full mechanics, listings and MVP scope are in [`CONCEPT.md`](CONCEPT.md). Open decisions and tasks are in [`TODO.md`](TODO.md).
+Full mechanics, listings and MVP scope are in [`CONCEPT.md`](CONCEPT.md). Open decisions and tasks are in [`TODO.md`](TODO.md). Rough screen sketches are in [`WIREFRAMES.md`](WIREFRAMES.md).
 
 **Weekend:** July 2027
 
